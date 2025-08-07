@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+</head>
+<body>
+    <header>
+        <img width="200" id="header-img" src="https://cdn.dribbble.com/userupload/21229017/file/original-68e28b2a051bb3fba133cef87f9c7691.jpg?format=webp&resize=400x300&vertical=center" alt="logo">
+        <h1>KATE'S PASTA</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Order-form</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <article>
+                <h3>Spaghetti alla Carbonara</h3>
+                <p>Spaghetti met wangspek, ei en roomsaus <i>€19,50</i></p>
+                <img width="200" src="https://management.reservi.be/images/shop_product/c_c/520x390/2x9b9ltizxn88b1pw652xdaek7qun6cg1601628929.JPG" alt="Spaghetti alla Carbonara">
+            </article>
+            <article>
+                <h3>Spaghetti alle Vongole e Scampi</h3>
+                <p>Spaghetti met venusschelpen, scampi en tomaat. <i>€24,50</i></p>
+                <img width="200" src="https://management.reservi.be/images/shop_product/c_c/520x390/hn98kh4u37qrh9z603ispksvmf3dcl4j1601628085.JPG" alt="Spaghetti alle Vongole e Scampi">
+            </article>
+            <article>
+                <h3>Penne Vodka</h3>
+                <p>Penne met wangspek, kappertjes, vodka en verse tomatenroomsaus <i>€20</i></p>
+                <img width="200" src="https://management.reservi.be/images/shop_product/c_c/520x390/3ag0m56ulqc8sjugpiow11mvdipnhuv31601628750.JPG" alt="Penne Vodka">
+            </article>
+            
+        </section>
+
+        <section id="place-your-order">
+            <h2>Place Your Order</h2>
+            <form>
+                <label for="Spaghetti-alla-Carbonara">Spaghetti alla Carbonara:</label>
+                <input type="number" id="Spaghetti-alla-Carbonara" name="Spaghetti-alla-Carbonara" value="0" min="0">
+                <input type="checkbox"> Extra wangspek<br>
+                <br>
+              
+                <label for="Spaghetti-alle-Vongole-e-Scampi">Spaghetti alle Vongole e Scampi:</label>
+                <input type="number" id="Spaghetti-alle-Vongole-e-Scampi" name="Spaghetti-alle-Vongole-e-Scampi" value="0" min="0">
+                <input type="checkbox"> Extra Scampi <input type="checkbox"> Extra Vongole<br>
+                <br>
+              
+                <label for="Penne-Vodka">Penne Vodka:</label>
+                <input type="number" id="Penne-Vodka" name="Penne-Vodka" value="0" min="0">
+                <input type="checkbox"> Extra tomatenroomsaus<br>
+                <br>
+              
+                <button type="submit">Go To Checkout</button>
+              </form>
+              
+        </section>
+    </main>
+    <footer>
+        <p>Made with love by @AnthonyMPA</p>
+    </footer>
+</body>
+</html>
